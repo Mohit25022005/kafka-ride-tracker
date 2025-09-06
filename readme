@@ -46,4 +46,4 @@ This is how the system works:
 - **Kafka** → stores and distributes messages.
 - **Consumers** → read updates in real time.
 
-![Kafka Architecture](./assets/kafka-architecture.png)
+![Kafka Architecture](./assets/Arch.png)
